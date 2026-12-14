@@ -1,0 +1,24 @@
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+local.properties
+
+# Binaries & keystores
+*.apk
+*.ap_
+*.aab
+*.dex
+*.jks
+*.keystore
+
+# OS & misc
+.DS_Store
+Thumbs.db
+captures/
+.cxx/
